@@ -1,0 +1,302 @@
+{
+  "nodes": [
+    {
+      "id": "paulo-guedes",
+      "label": "Paulo Guedes",
+      "type": "person",
+      "description": "Brazilian economist and minister whose offshore holdings became part of a public conflict-of-interest debate.",
+      "isContext": false,
+      "centralityWeight": 5,
+      "evidenceStatus": "documented actor in the teaching dataset"
+    },
+    {
+      "id": "dreadnoughts-international",
+      "label": "Dreadnoughts International",
+      "type": "entity",
+      "description": "Offshore company node used here as a teaching example of how legal structures become visually central in leak-based network graphs.",
+      "isContext": false,
+      "centralityWeight": 4.6,
+      "evidenceStatus": "documented company node in the classroom model"
+    },
+    {
+      "id": "guardian-holdings",
+      "label": "Guardian Holdings Ltd.",
+      "type": "entity",
+      "description": "Secondary holding company included to make the ownership chain legible in a small classroom dataset.",
+      "isContext": false,
+      "centralityWeight": 3.7,
+      "evidenceStatus": "simplified ownership-layer example"
+    },
+    {
+      "id": "investment-vehicle",
+      "label": "Investment Vehicle",
+      "type": "entity",
+      "description": "A simplified downstream entity showing how layered structures can make an offshore network look technical and procedural.",
+      "isContext": false,
+      "centralityWeight": 3.2,
+      "isUncertain": true,
+      "evidenceStatus": "schematic or inferred placeholder",
+      "uncertaintyNote": "This node is intentionally schematic so the uncertainty view can show how some parts of a network are modeled rather than directly documented."
+    },
+    {
+      "id": "trident-trust",
+      "label": "Trident Trust",
+      "type": "intermediary",
+      "description": "Intermediary node representing the service providers that help formalize offshore structures.",
+      "isContext": false,
+      "centralityWeight": 3,
+      "evidenceStatus": "intermediary example"
+    },
+    {
+      "id": "nominee-service",
+      "label": "Nominee Director Service",
+      "type": "intermediary",
+      "description": "Demonstrates how support services can sit between people and entities in a leak-derived graph.",
+      "isContext": false,
+      "centralityWeight": 2.4,
+      "isUncertain": true,
+      "evidenceStatus": "generic intermediary placeholder",
+      "uncertaintyNote": "This is a pedagogical stand-in rather than a claim about one specific service relationship."
+    },
+    {
+      "id": "road-town-office",
+      "label": "Road Town Registered Office",
+      "type": "address",
+      "description": "Registered office address in Tortola, included to show how administrative details can dominate a graph while saying little about public meaning.",
+      "isContext": false,
+      "centralityWeight": 1.7,
+      "evidenceStatus": "administrative detail"
+    },
+    {
+      "id": "british-virgin-islands",
+      "label": "British Virgin Islands",
+      "type": "jurisdiction",
+      "description": "Jurisdiction node showing where the offshore entities are legally situated.",
+      "isContext": false,
+      "centralityWeight": 2.3,
+      "evidenceStatus": "jurisdictional context"
+    },
+    {
+      "id": "economy-ministry",
+      "label": "Brazilian Economy Ministry",
+      "type": "context",
+      "description": "Context node linking the offshore structure to the institutional setting in which conflict-of-interest concerns emerged.",
+      "isContext": true,
+      "centralityWeight": 2.8,
+      "evidenceStatus": "public institutional context"
+    },
+    {
+      "id": "ministerial-role",
+      "label": "Ministerial Role (2019-2021)",
+      "type": "context",
+      "description": "Marks the period in public office that made the offshore network politically consequential rather than merely technical.",
+      "isContext": true,
+      "centralityWeight": 2.9,
+      "evidenceStatus": "public office timeline"
+    },
+    {
+      "id": "pandora-papers",
+      "label": "Pandora Papers Reporting",
+      "type": "context",
+      "description": "Represents the leak and journalistic reporting layer that made the offshore structure visible to the public.",
+      "isContext": true,
+      "centralityWeight": 2.5,
+      "evidenceStatus": "reporting context"
+    },
+    {
+      "id": "exchange-rate-pressure",
+      "label": "Exchange-rate Pressure",
+      "type": "context",
+      "description": "A policy context node suggesting why offshore assets were read through questions of incentive and public interest.",
+      "isContext": true,
+      "centralityWeight": 2.1,
+      "isUncertain": true,
+      "evidenceStatus": "interpretive context",
+      "uncertaintyNote": "This node represents a public interpretive frame, not a direct ownership relation."
+    },
+    {
+      "id": "conflict-interest",
+      "label": "Conflict-of-interest Debate",
+      "type": "context",
+      "description": "A public interpretation node showing that the controversy depends on more than the ownership chain itself.",
+      "isContext": true,
+      "centralityWeight": 3.1,
+      "evidenceStatus": "public controversy"
+    },
+    {
+      "id": "asset-disclosure",
+      "label": "Asset Disclosure Debate",
+      "type": "context",
+      "description": "Shows how reporting quickly expanded from legal structure to questions of disclosure, ethics, and governance.",
+      "isContext": true,
+      "centralityWeight": 2.2,
+      "evidenceStatus": "public debate context"
+    },
+    {
+      "id": "policy-decisions",
+      "label": "Policy Decisions Affecting Markets",
+      "type": "context",
+      "description": "Contextual reminder that public concern centered on policy power, not simply on company paperwork.",
+      "isContext": true,
+      "centralityWeight": 2,
+      "isUncertain": true,
+      "evidenceStatus": "interpretive context",
+      "uncertaintyNote": "This node compresses a broader policy context into one classroom-friendly label."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "source": "paulo-guedes",
+      "target": "dreadnoughts-international",
+      "label": "beneficial owner",
+      "kind": "ownership"
+    },
+    {
+      "id": "edge-2",
+      "source": "dreadnoughts-international",
+      "target": "guardian-holdings",
+      "label": "owns",
+      "kind": "ownership"
+    },
+    {
+      "id": "edge-3",
+      "source": "guardian-holdings",
+      "target": "investment-vehicle",
+      "label": "holds",
+      "kind": "ownership",
+      "isUncertain": true
+    },
+    {
+      "id": "edge-4",
+      "source": "dreadnoughts-international",
+      "target": "trident-trust",
+      "label": "incorporated via",
+      "kind": "service"
+    },
+    {
+      "id": "edge-5",
+      "source": "guardian-holdings",
+      "target": "trident-trust",
+      "label": "administered via",
+      "kind": "service"
+    },
+    {
+      "id": "edge-6",
+      "source": "trident-trust",
+      "target": "nominee-service",
+      "label": "uses",
+      "kind": "service",
+      "isUncertain": true
+    },
+    {
+      "id": "edge-7",
+      "source": "dreadnoughts-international",
+      "target": "road-town-office",
+      "label": "registered at",
+      "kind": "registration"
+    },
+    {
+      "id": "edge-8",
+      "source": "road-town-office",
+      "target": "british-virgin-islands",
+      "label": "located in",
+      "kind": "registration"
+    },
+    {
+      "id": "edge-9",
+      "source": "dreadnoughts-international",
+      "target": "british-virgin-islands",
+      "label": "registered in",
+      "kind": "registration"
+    },
+    {
+      "id": "edge-10",
+      "source": "paulo-guedes",
+      "target": "ministerial-role",
+      "label": "held",
+      "kind": "contextual"
+    },
+    {
+      "id": "edge-11",
+      "source": "ministerial-role",
+      "target": "economy-ministry",
+      "label": "within",
+      "kind": "contextual"
+    },
+    {
+      "id": "edge-12",
+      "source": "ministerial-role",
+      "target": "policy-decisions",
+      "label": "linked to",
+      "kind": "contextual",
+      "isUncertain": true
+    },
+    {
+      "id": "edge-13",
+      "source": "policy-decisions",
+      "target": "exchange-rate-pressure",
+      "label": "framed by",
+      "kind": "contextual",
+      "isUncertain": true
+    },
+    {
+      "id": "edge-14",
+      "source": "exchange-rate-pressure",
+      "target": "conflict-interest",
+      "label": "intensified",
+      "kind": "contextual"
+    },
+    {
+      "id": "edge-15",
+      "source": "pandora-papers",
+      "target": "dreadnoughts-international",
+      "label": "revealed",
+      "kind": "contextual"
+    },
+    {
+      "id": "edge-16",
+      "source": "pandora-papers",
+      "target": "paulo-guedes",
+      "label": "named",
+      "kind": "contextual"
+    },
+    {
+      "id": "edge-17",
+      "source": "conflict-interest",
+      "target": "paulo-guedes",
+      "label": "centered on",
+      "kind": "contextual"
+    },
+    {
+      "id": "edge-18",
+      "source": "asset-disclosure",
+      "target": "conflict-interest",
+      "label": "fed into",
+      "kind": "contextual"
+    },
+    {
+      "id": "edge-19",
+      "source": "asset-disclosure",
+      "target": "ministerial-role",
+      "label": "questioned",
+      "kind": "contextual"
+    },
+    {
+      "id": "edge-20",
+      "source": "british-virgin-islands",
+      "target": "conflict-interest",
+      "label": "complicated",
+      "kind": "contextual",
+      "isUncertain": true
+    },
+    {
+      "id": "edge-21",
+      "source": "investment-vehicle",
+      "target": "conflict-interest",
+      "label": "appears in",
+      "kind": "contextual",
+      "isUncertain": true
+    }
+  ]
+}
